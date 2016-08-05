@@ -16,5 +16,5 @@ When using code with dependencies, everything is required to be in a zipped pack
 * Point the Lambda function to the zip file in the bucket
 * And... not have it work even though it ran fine on the command line and have no helpful error messages produced
 
-It was sour work and way more stressful than it had any right to be. Our conclusion which seems to be the consensus based upon the cries for help from other developers is that Lambda is a great choice for any simple function that can be line edited in the Lambda console, but quickly becomes unreasonable when external dependencies are required.
+It was sour work with a considerable learning curve and way more stressful than it had any right to be. While our problems were probably mostly due to some misunderstanding on our part, it just wasn't worth it to spend more time figuring it out. Our conclusion which seems to be the consensus based upon the cries for help from other developers is that Lambda is a great choice for any simple function that can be line edited in the Lambda console, but quickly becomes unreasonable when external dependencies are required.
  
